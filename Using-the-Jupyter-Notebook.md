@@ -1,5 +1,3 @@
-# Using the Jupyter Notebook
-
 In order to complete the 3 protein separation assignment, you need to interact with the provided Jupyter Notebook. This page contains detailed instructions on how to use the Jupyter Notebook.
 
 For RPI students, you have been given information to access the JupyterHub that has been set up for this class. We are using JupyterHub because it allows us to run the CADET simulation without needing to download any software. However, it is possible to install and use CADET on your own computer. More information about the CADET software can be found here: https://cadet.github.io/master/index.html
