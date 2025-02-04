@@ -1,4 +1,6 @@
-## Three Protein Separation Chromatography Modeling Exercise
+# Three Protein Separation Chromatography Modeling Exercise
+
+## Introduction
 
 You have been hired by a small biopharmaceuticals company alongside a team of skilled chromatographers.
 For one of your first tasks, you have been given a mixture of a protein-based drug product along with two
@@ -14,7 +16,8 @@ For the process to remain economical, the yield of the product must exceed 85% a
 sequence (not including the loading step) must be less than 40 CV. Due to complications with mixing in the
 chromatographic system, it is not permissible to use linear salt gradients and only salt steps may be used.
 
-### Complete the following 2 tasks:
+## Tasks
+**Complete the following 2 tasks:**
 
 a) Initially, you wish to model this separation under low-loading conditions (where the amount of protein
 added refers to the linear region of the isotherm). The intended column loading of the low loading
