@@ -1,6 +1,4 @@
-# Three Protein Separation Chromatography Modeling Exercise
-
-## Introduction
+# Introduction
 
 You have been hired by a small biopharmaceuticals company alongside a team of skilled chromatographers.
 For one of your first tasks, you have been given a mixture of a protein-based drug product along with two
@@ -16,7 +14,7 @@ For the process to remain economical, the yield of the product must exceed 85% a
 sequence (not including the loading step) must be less than 40 CV. Due to complications with mixing in the
 chromatographic system, it is not permissible to use linear salt gradients and only salt steps may be used.
 
-## Tasks
+# Tasks
 **Complete the following 2 tasks:**
 
 a) Initially, you wish to model this separation under low-loading conditions (where the amount of protein
@@ -28,6 +26,10 @@ under high-loading conditions (where the amount of protein added refers to the n
 isotherm. The intended column loading of the high loading operation is 45 mg/ml of total protein
 (including the product and impurities).
 
+**Please submit the salt concentration, step lengths, and fraction cutoffs that you found for part A and B along
+with screenshots of your 2 chromatogram plots and 2 output results tables.**
+
+# Information
 **Use the following information about the feed solution and chromatography column. The residence time for
 all steps in the process is 3 minutes.**
 
@@ -53,6 +55,3 @@ Note: You must calculate the length of the loading step using the intended colum
 information. Parameters you can change to achieve your goal include the salt concentrations, step lengths,
 and fraction collection cutoff concentration. All other parameters should match those given in the problem.
 To be successful, the purity and yield of component two from step 2 alone should be >96% and >85%)
-
-**Please submit the salt concentration, step lengths, and fraction cutoffs that you found for part A and B along
-with screenshots of your 2 chromatogram plots and 2 output results tables.**
