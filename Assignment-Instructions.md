@@ -49,7 +49,7 @@ all steps in the process is 3 minutes.**
 | Ep                         | 0.9    |
 | Particle Diameter [µm]     | 85     |
 | Pore Radius [nm]          | 32     |
-| Ionic Capacity [mol/L column] | 91   |
+| Ionic Capacity [mmol/L column] | 91   |
 
 Note: You must calculate the length of the loading step using the intended column loading and given
 information. Parameters you can change to achieve your goal include the salt concentrations, step lengths,
