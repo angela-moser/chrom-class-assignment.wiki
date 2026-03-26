@@ -11,7 +11,7 @@ Note: you may or may not see a model.h5 file. It will appear after you run the C
 
 Click on three_protein_separation.ipynb in the file browser to open it. The file already contains all the information necessary to run the model, but you will need to modify certain parameters to achieve the goal in the homework.
 
-First, if using the CADET JupyterHub, make sure the top right corner of the window shows “Python[conda env:CADET_5.0.3]”. If it shows something else, click on the words and select “Python[conda env:CADET_5.0.3]” from the drop down menu.
+First, if using the CADET JupyterHub, make sure the top right corner of the window shows “Python[conda env:CADET_5.1.0]”. If it shows something else, click on the words and select “Python[conda env:CADET_5.1.0]” from the drop down menu.
 
 To check that everything is working correctly, click Run near the top of the window and click Run All Cells in the drop down. This runs the whole Notebook all the way through.
 
